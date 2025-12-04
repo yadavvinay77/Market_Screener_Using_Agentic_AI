@@ -1,0 +1,39 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# --- Virtual Environment ---
+venv/
+.env/
+env/
+.venv/
+
+# --- Streamlit cache ---
+.streamlit/
+cache/
+logs/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- Data files (optional – keep history offline dataset private) ---
+data/history/*.csv
+
+# If you want to publish sample CSVs, remove above line.
+
+# --- OS / IDE Files ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Model weights / large files ---
+models/
+*.pt
+*.h5
+
+# --- Pip wheel cache ---
+pip-wheel-metadata/

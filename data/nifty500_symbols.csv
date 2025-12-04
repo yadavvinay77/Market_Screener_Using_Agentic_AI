@@ -1,0 +1,504 @@
+symbol,name
+RELIANCE.NS,Reliance Industries Ltd
+TCS.NS,Tata Consultancy Services Ltd
+HDFCBANK.NS,HDFC Bank Ltd
+ICICIBANK.NS,ICICI Bank Ltd
+INFY.NS,Infosys Ltd
+HINDUNILVR.NS,Hindustan Unilever Ltd
+SBIN.NS,State Bank of India
+BHARTIARTL.NS,Bharti Airtel Ltd
+ITC.NS,ITC Ltd
+LICI.NS,Life Insurance Corporation of India
+KOTAKBANK.NS,Kotak Mahindra Bank Ltd
+LT.NS,Larsen & Toubro Ltd
+ADANIENT.NS,Adani Enterprises Ltd
+ADANIGREEN.NS,Adani Green Energy Ltd
+ADANIPORTS.NS,Adani Ports and SEZ Ltd
+ADANIPOWER.NS,Adani Power Ltd
+ADANITRANS.NS,Adani Transmission Ltd
+BAJAJFINSV.NS,Bajaj Finserv Ltd
+BAJFINANCE.NS,Bajaj Finance Ltd
+MARUTI.NS,Maruti Suzuki India Ltd
+TITAN.NS,Titan Company Ltd
+ULTRACEMCO.NS,UltraTech Cement Ltd
+SUNPHARMA.NS,Sun Pharmaceutical Industries Ltd
+WIPRO.NS,Wipro Ltd
+ASIANPAINT.NS,Asian Paints Ltd
+BAJAJ-AUTO.NS,Bajaj Auto Ltd
+ONGC.NS,Oil & Natural Gas Corporation Ltd
+NTPC.NS,NTPC Ltd
+POWERGRID.NS,Power Grid Corporation of India Ltd
+JSWSTEEL.NS,JSW Steel Ltd
+TATAMOTORS.NS,Tata Motors Ltd
+HCLTECH.NS,HCL Technologies Ltd
+AXISBANK.NS,Axis Bank Ltd
+ADANITOTALGAS.NS,Adani Total Gas Ltd
+TATASTEEL.NS,Tata Steel Ltd
+HAVELLS.NS,Havells India Ltd
+DIVISLAB.NS,Divi’s Laboratories Ltd
+TECHM.NS,Tech Mahindra Ltd
+NESTLEIND.NS,Nestle India Ltd
+GRASIM.NS,Grasim Industries Ltd
+BRITANNIA.NS,Britannia Industries Ltd
+CIPLA.NS,Cipla Ltd
+DRREDDY.NS,Dr. Reddy’s Laboratories Ltd
+BAJAJHLDNG.NS,Bajaj Holdings & Investment Ltd
+BEL.NS,Bharat Electronics Ltd
+CHOLAFIN.NS,Cholamandalam Investment & Finance Co Ltd
+DLF.NS,DLF Ltd
+ICICIPRULI.NS,ICICI Prudential Life Insurance Ltd
+ICICIGI.NS,ICICI Lombard General Insurance Ltd
+HDFCLIFE.NS,HDFC Life Insurance Ltd
+EICHERMOT.NS,Eicher Motors Ltd
+HDFCAMC.NS,HDFC Asset Management Co Ltd
+HEROMOTOCO.NS,Hero MotoCorp Ltd
+INDIGO.NS,InterGlobe Aviation Ltd
+PIDILITIND.NS,Pidilite Industries Ltd
+COLPAL.NS,Colgate-Palmolive India Ltd
+PEL.NS,Piramal Enterprises Ltd
+M&M.NS,Mahindra & Mahindra Ltd
+PIDILITIND.NS,Pidilite Industries Ltd
+MUTHOOTFIN.NS,Muthoot Finance Ltd
+GAIL.NS,GAIL India Ltd
+SIEMENS.NS,Siemens Ltd
+BPCL.NS,Bharat Petroleum Corporation Ltd
+IOC.NS,Indian Oil Corporation Ltd
+AMBUJACEM.NS,Ambuja Cements Ltd
+ACC.NS,ACC Ltd
+ZEEL.NS,Zee Entertainment Enterprises Ltd
+INDUSINDBK.NS,IndusInd Bank Ltd
+BANKBARODA.NS,Bank of Baroda
+FEDERALBNK.NS,Federal Bank Ltd
+IDFCFIRSTB.NS,IDFC First Bank Ltd
+BANDHANBNK.NS,Bandhan Bank Ltd
+CANBK.NS,Canara Bank
+PNB.NS,Punjab National Bank
+INDIANB.NS,Indian Bank
+JINDALSTEL.NS,Jindal Steel & Power Ltd
+VEDL.NS,Vedanta Ltd
+COALINDIA.NS,Coal India Ltd
+HAL.NS,Hindustan Aeronautics Ltd
+IRCTC.NS,Indian Railway Catering & Tourism Corp Ltd
+IRFC.NS,Indian Railway Finance Corporation Ltd
+POLYCAB.NS,Polycab India Ltd
+APOLLOTYRE.NS,Apollo Tyres Ltd
+TATACONSUM.NS,Tata Consumer Products Ltd
+DABUR.NS,Dabur India Ltd
+BOSCHLTD.NS,Bosch Ltd
+UBL.NS,United Breweries Ltd
+MFSL.NS,Max Financial Services Ltd
+GODREJCP.NS,Godrej Consumer Products Ltd
+HINDALCO.NS,Hindalco Industries Ltd
+SRF.NS,SRF Ltd
+TRENT.NS,Trent Ltd
+BATTERY.NS,Eveready Industries India Ltd
+BERGEPAINT.NS,Berger Paints India Ltd
+ASTRAL.NS,Astral Ltd
+WHIRLPOOL.NS,Whirlpool of India Ltd
+INDIGO.NS,InterGlobe Aviation Ltd
+LODHA.NS,Macrotech Developers Ltd
+NAVINFLUOR.NS,Navin Fluorine International Ltd
+COROMANDEL.NS,Coromandel International Ltd
+GODREJPROP.NS,Godrej Properties Ltd
+GLAND.NS,Gland Pharma Ltd
+EXIDEIND.NS,Exide Industries Ltd
+AUROPHARMA.NS,Aurobindo Pharma Ltd
+KANSAINER.NS,Kansai Nerolac Paints Ltd
+ESCORTS.NS,Escorts Kubota Ltd
+MPHASIS.NS,Mphasis Ltd
+LALPATHLAB.NS,Dr Lal PathLabs Ltd
+AUBANK.NS,AU Small Finance Bank Ltd
+ALKEM.NS,Alkem Laboratories Ltd
+APLLTD.NS,Apollo Hospitals Enterprise Ltd
+JUBLFOOD.NS,Jubilant FoodWorks Ltd
+PAGEIND.NS,Page Industries Ltd
+ABB.NS,ABB India Ltd
+THERMAX.NS,Thermax Ltd
+ENDURANCE.NS,Endurance Technologies Ltd
+IDFC.NS,IDFC Ltd
+BALKRISIND.NS,Balkrishna Industries Ltd
+MANAPPURAM.NS,Manappuram Finance Ltd
+ABCAPITAL.NS,Aditya Birla Capital Ltd
+ABFRL.NS,Aditya Birla Fashion & Retail Ltd
+TORNTPHARM.NS,Torrent Pharmaceuticals Ltd
+TORNTPOWER.NS,Torrent Power Ltd
+UBL.NS,United Breweries Ltd
+UJJIVANSFB.NS,Ujjivan Small Finance Bank Ltd
+LAURUSLABS.NS,Laurus Labs Ltd
+HONAUT.NS,Honeywell Automation India Ltd
+ICRA.NS,ICRA Ltd
+JMFINANCIL.NS,JM Financial Ltd
+SYNGENE.NS,Syngene International Ltd
+SONACOMS.NS,Sona BLW Precision Forgings Ltd
+TATAELXSI.NS,Tata Elxsi Ltd
+TATACHEM.NS,Tata Chemicals Ltd
+APARINDS.NS,Apar Industries Ltd
+JKTYRE.NS,JK Tyre & Industries Ltd
+CROMPTON.NS,Crompton Greaves Consumer Electricals Ltd
+VGUARD.NS,V-Guard Industries Ltd
+TRIDENT.NS,Trident Ltd
+ASHOKLEY.NS,Ashok Leyland Ltd
+CHAMBLFERT.NS,Chambal Fertilisers and Chemicals Ltd
+HATSUN.NS,Hatsun Agro Product Ltd
+FACT.NS,Fertilisers and Chemicals Travancore Ltd
+NATIONALUM.NS,National Aluminium Co Ltd
+MAHINDCIE.NS,Mahindra CIE Automotive Ltd
+JSWENERGY.NS,JSW Energy Ltd
+ZENSARTECH.NS,Zensar Technologies Ltd
+KEC.NS,KEC International Ltd
+CESC.NS,CESC Ltd
+PRESTIGE.NS,Prestige Estates Projects Ltd
+SUNDARMFIN.NS,Sundaram Finance Ltd
+SUNTV.NS,Sun TV Network Ltd
+GRAPHITE.NS,Graphite India Ltd
+GRANULES.NS,Granules India Ltd
+BHEL.NS,Bharat Heavy Electricals Ltd
+COCHINSHIP.NS,Cochin Shipyard Ltd
+GLAXO.NS,GlaxoSmithKline Pharmaceuticals Ltd
+OIL.NS,Oil India Ltd
+RVNL.NS,Rail Vikas Nigam Ltd
+NH.NS,Narayana Hrudayalaya Ltd
+METROPOLIS.NS,Metropolis Healthcare Ltd
+POLYMED.NS,Poly Medicure Ltd
+PNCINFRA.NS,PNC Infratech Ltd
+LINDEINDIA.NS,Linde India Ltd
+KPRMILL.NS,KPR Mill Ltd
+INDHOTEL.NS,Indian Hotels Company Ltd
+AMARAJABAT.NS,Amara Raja Batteries Ltd
+BASF.NS,BASF India Ltd
+RATNAMANI.NS,Ratnamani Metals & Tubes Ltd
+BAJAJELEC.NS,Bajaj Electricals Ltd
+BECTORFOOD.NS,Mrs Bectors Food Specialities Ltd
+BARBEQUE.NS,Barbeque Nation Hospitality Ltd
+DEVYANI.NS,Devyani International Ltd
+INDIAMART.NS,IndiaMART InterMESH Ltd
+GODFRYPHLP.NS,Godfrey Phillips India Ltd
+HINDCOPPER.NS,Hindustan Copper Ltd
+JMFINANCIL.NS,JM Financial Ltd
+INTELLECT.NS,Intellect Design Arena Ltd
+GLS.NS,Glenmark Life Sciences Ltd
+HFCL.NS,HFCL Ltd
+DEEPAKNTR.NS,Deepak Nitrite Ltd
+MAHLOG.NS,Mahindra Logistics Ltd
+BLS.NS,BLS International Services Ltd
+FINEORG.NS,Fine Organic Industries Ltd
+KALPATPOWR.NS,Kalpataru Power Transmission Ltd
+TATACOMM.NS,Tata Communications Ltd
+KAYNES.NS,Kaynes Technology India Ltd
+REDINGTON.NS,Redington Ltd
+FINCABLES.NS,Finolex Cables Ltd
+FINPIPE.NS,Finolex Industries Ltd
+CAMS.NS,Computer Age Management Services Ltd
+ROUTE.NS,Route Mobile Ltd
+AARTIDRUGS.NS,Aarti Drugs Ltd
+AARTIIND.NS,Aarti Industries Ltd
+VTL.NS,Vardhman Textiles Ltd
+BBTC.NS,Bombay Burmah Trading Corporation Ltd
+MAHSEAMLES.NS,Mahindra Seamless Ltd
+AFFLE.NS,Affle India Ltd
+SUZLON.NS,Suzlon Energy Ltd
+EIDPARRY.NS,EID Parry India Ltd
+POWERMECH.NS,Power Mech Projects Ltd
+RBLBANK.NS,RBL Bank Ltd
+TTKPRESTIG.NS,TTK Prestige Ltd
+TVSMOTOR.NS,TVS Motor Company Ltd
+UCOBANK.NS,UCO Bank
+UNIONBANK.NS,Union Bank of India
+YESBANK.NS,Yes Bank Ltd
+IDBI.NS,IDBI Bank Ltd
+J&KBANK.NS,The Jammu & Kashmir Bank Ltd
+CSBBANK.NS,CSB Bank Ltd
+EQUITASBNK.NS,Equitas Small Finance Bank Ltd
+KARURVYSYA.NS,Karur Vysya Bank Ltd
+DCBBANK.NS,DCB Bank Ltd
+UJJIVAN.NS,Ujjivan Financial Services Ltd
+MMTC.NS,MMTC Ltd
+NLCINDIA.NS,NLC India Ltd
+HGINFRA.NS,H.G. Infra Engineering Ltd
+AIAENG.NS,AIA Engineering Ltd
+TATAINVEST.NS,Tata Investment Corporation Ltd
+IDFCFIRSTB.NS,IDFC First Bank Ltd
+RITES.NS,RITES Ltd
+NBCC.NS,NBCC (India) Ltd
+ACE.NS,Action Construction Equipment Ltd
+ARVINDFASN.NS,Arvind Fashions Ltd
+LXCHEM.NS,Laxmi Organic Industries Ltd
+LTTS.NS,L&T Technology Services Ltd
+ASAHIINDIA.NS,Asahi India Glass Ltd
+AAVAS.NS,Aavas Financiers Ltd
+GUJGASLTD.NS,Gujarat Gas Ltd
+GSPL.NS,Gujarat State Petronet Ltd
+GUJALKALI.NS,Gujarat Alkalies & Chemicals Ltd
+GUJFLUORO.NS,Gujarat Fluorochemicals Ltd
+DEEPAKFERT.NS,Deepak Fertilisers & Petrochemicals Corp
+GNFC.NS,Gujarat Narmada Valley Fertilizers & Chemicals
+ALKYLAMINE.NS,Alkyl Amines Chemicals Ltd
+BALAMINES.NS,Balaji Amines Ltd
+VINATIORGA.NS,Vinati Organics Ltd
+ATUL.NS,Atul Ltd
+BAYERCROP.NS,Bayer Cropscience Ltd
+PIIND.NS,PI Industries Ltd
+SHRIRAMFIN.NS,Shriram Finance Ltd
+SHYAMMETL.NS,Shyam Metalics and Energy Ltd
+CUB.NS,City Union Bank Ltd
+EMAMILTD.NS,Emami Ltd
+GICRE.NS,General Insurance Corporation of India
+HDFCAMC.NS,HDFC Asset Management Company Ltd
+HATSUN.NS,Hatsun Agro Product Ltd
+IFBIND.NS,IFB Industries Ltd
+INDIANB.NS,Indian Bank
+ITDC.NS,India Tourism Development Corp Ltd
+ITI.NS,ITI Ltd
+JBCHEPHARM.NS,JB Chemicals & Pharmaceuticals Ltd
+JSWHL.NS,JSW Holdings Ltd
+JINDALSAW.NS,Jindal Saw Ltd
+JINDRILL.NS,Jindal Drilling & Industries Ltd
+VOLTAS.NS,Voltas Ltd
+VAKRANGEE.NS,Vakrangee Ltd
+SUNCLAYLTD.NS,Sunrise Industries Ltd (Previously Sundaram-Clayton)
+BAJAJCON.NS,Bajaj Consumer Care Ltd
+BLUESTARCO.NS,Blue Star Ltd
+ZENTEC.NS,Zentech India Ltd
+TANLA.NS,Tanla Platforms Ltd
+SYMPHONY.NS,Symphony Ltd
+TEAMLEASE.NS,TeamLease Services Ltd
+THOMASCOOK.NS,Thomas Cook India Ltd
+SPICEJET.NS,SpiceJet Ltd
+RAIN.NS,Rain Industries Ltd
+REPCOHOME.NS,Repco Home Finance Ltd
+RELAXO.NS,Relaxo Footwears Ltd
+RALLIS.NS,Rallis India Ltd
+RADICO.NS,Radico Khaitan Ltd
+QUESS.NS,Quess Corp Ltd
+ORIENTELEC.NS,Orient Electric Ltd
+OLECTRA.NS,Olectra Greentech Ltd
+NYKAA.NS,FSN E-Commerce Ventures Ltd (Nykaa)
+NATCOPHARM.NS,Natco Pharma Ltd
+NAUKRI.NS,Info Edge India Ltd
+MOTILALOFS.NS,Motilal Oswal Financial Services Ltd
+METROBRAND.NS,Metro Brands Ltd
+MINDTREE.NS,Mindtree Ltd (Merged into LTI Mindtree)
+MAHSCOOTER.NS,Maharashtra Scooters Ltd
+MAHINDCIE.NS,Mahindra CIE Automotive Ltd
+MAHSEAMLES.NS,Mahindra Seamless Ltd
+M&MFIN.NS,M&M Financial Services Ltd
+LTF.NS,L&T Finance Holdings Ltd
+LICHSGFIN.NS,LIC Housing Finance Ltd
+KSB.NS,KSB Ltd
+KRBL.NS,KRBL Ltd
+KPITTECH.NS,KPIT Technologies Ltd
+KOLTEPATIL.NS,Kolte-Patil Developers Ltd
+KIRLOSBROS.NS,Kirloskar Brothers Ltd
+KIRLOSENG.NS,Kirloskar Oil Engines Ltd
+KHADIM.NS,Khadim India Ltd
+KAJARIACER.NS,Kajaria Ceramics Ltd
+JYOTHYLAB.NS,Jyothy Labs Ltd
+JUSTDIAL.NS,Just Dial Ltd
+JUBLINGREA.NS,Jubilant Ingrevia Ltd
+JUBLPHARMA.NS,Jubilant Pharmova Ltd
+JSL.NS,Jindal Stainless Ltd
+JSWISPL.NS,JSW Ispat Special Products Ltd
+JMFINANCIL.NS,JM Financial Ltd
+JKLAKSHMI.NS,JK Lakshmi Cement Ltd
+JKPAPER.NS,JK Paper Ltd
+JKCEMENT.NS,JK Cement Ltd
+JAMNAAUTO.NS,Jamna Auto Industries Ltd
+ITI.NS,ITI Ltd
+IRCON.NS,IRCON International Ltd
+INOXWIND.NS,Inox Wind Ltd
+INGERRAND.NS,Ingersoll Rand India Ltd
+GUJFLUORO.NS,Gujarat Fluorochemicals Ltd
+GUJALKALI.NS,Gujarat Alkalies & Chemicals Ltd
+GRANULES.NS,Granules India Ltd
+GRAPHITE.NS,Graphite India Ltd
+GLENMARK.NS,Glenmark Pharmaceuticals Ltd
+GLAND.NS,Gland Pharma Ltd
+GLAXO.NS,GlaxoSmithKline Pharmaceuticals Ltd
+GODREJPROP.NS,Godrej Properties Ltd
+GODREJCP.NS,Godrej Consumer Products Ltd
+GODREJFARMA.NS,Godrej Agrovet Ltd
+GODFRYPHLP.NS,Godfrey Phillips India Ltd
+GODREJIND.NS,Godrej Industries Ltd
+GMMPFAUDLR.NS,GMM Pfaudler Ltd
+GNFC.NS,Gujarat Narmada Valley Fertilisers & Chemicals Ltd
+GMRINFRA.NS,GMR Infrastructure Ltd
+GATEWAY.NS,Gateway Distriparks Ltd
+FEDERALBNK.NS,Federal Bank Ltd
+ENGINERSIN.NS,Engineers India Ltd
+EPL.NS,EPL Ltd
+EIDPARRY.NS,EID Parry (India) Ltd
+DCM.NS,DCM Ltd
+CUMMINSIND.NS,Cummins India Ltd
+CROMPTON.NS,Crompton Greaves Consumer Electricals Ltd
+CRISIL.NS,CRISIL Ltd
+COCHINSHIP.NS,Cochin Shipyard Ltd
+COLPAL.NS,Colgate-Palmolive (India) Ltd
+CIPLA.NS,Cipla Ltd
+CHENNPETRO.NS,Chennai Petroleum Corporation Ltd
+CASTROLIND.NS,Castrol India Ltd
+CARBORUNIV.NS,Carborundum Universal Ltd
+CAPLIPOINT.NS,Caplin Point Laboratories Ltd
+CANFINHOME.NS,Can Fin Homes Ltd
+CANBK.NS,Canara Bank
+BALKRISIND.NS,Balkrishna Industries Ltd
+AVANTIFEED.NS,Avanti Feeds Ltd
+AXISBANK.NS,Axis Bank Ltd
+AUROPHARMA.NS,Aurobindo Pharma Ltd
+ASIANPAINT.NS,Asian Paints Ltd
+ASHOKLEY.NS,Ashok Leyland Ltd
+APOLLOTYRE.NS,Apollo Tyres Ltd
+APLLTD.NS,Apollo Hospitals Enterprise Ltd
+ASAHIINDIA.NS,Asahi India Glass Ltd
+AARTIIND.NS,Aarti Industries Ltd
+AARTIDRUGS.NS,Aarti Drugs Ltd
+ATUL.NS,Atul Ltd
+ALOKINDS.NS,Alok Industries Ltd
+ALKYLAMINE.NS,Alkyl Amines Chemicals Ltd
+ALKEM.NS,Alkem Laboratories Ltd
+ABCAPITAL.NS,Aditya Birla Capital Ltd
+ABFRL.NS,Aditya Birla Fashion and Retail Ltd
+ABB.NS,ABB India Ltd
+ADANIPOWER.NS,Adani Power Ltd
+ADANIENT.NS,Adani Enterprises Ltd
+ADANITRANS.NS,Adani Transmission Ltd
+ADANIPORTS.NS,Adani Ports and SEZ Ltd
+ADANIGREEN.NS,Adani Green Energy Ltd
+ADANITOTALGAS.NS,Adani Total Gas Ltd
+ADANIENT.NS,Adani Enterprises Ltd
+ADANIFL.NS,Adani Foreign Ltd
+AAVAS.NS,Aavas Financiers Ltd
+TV18BRDCST.NS,TV18 Broadcast Ltd
+TVSMOTOR.NS,TVS Motor Company Ltd
+TV18PVT.NS,TV18 Private Ltd
+TVSENG.NS,TVS Engineering Ltd
+TRENT.NS,Trent Ltd
+TORNTPOWER.NS,Torrent Power Ltd
+TORNTPHARM.NS,Torrent Pharmaceuticals Ltd
+TORNTPOWER.NS,Torrent Power Ltd
+TIMKEN.NS,Timken India Ltd
+TIMESGTY.NS,Times Guaranty Ltd
+TITAN.NS,Titan Company Ltd
+TCS.NS,Tata Consultancy Services Ltd
+TATASTEEL.NS,Tata Steel Ltd
+TATACHEM.NS,Tata Chemicals Ltd
+TATACOMM.NS,Tata Communications Ltd
+TATACONSUM.NS,Tata Consumer Products Ltd
+TATAMOTORS.NS,Tata Motors Ltd
+TATAPOWER.NS,Tata Power Company Ltd
+TATAELXSI.NS,Tata Elxsi Ltd
+TATAINVEST.NS,Tata Investment Corporation Ltd
+TATAMETALI.NS,Tata Metaliks Ltd
+TATATECH.NS,Tata Technologies Ltd
+TTML.NS,Tata Teleservices Maharashtra Ltd
+THERMAX.NS,Thermax Ltd
+THEMISMED.NS,Themis Medicare Ltd
+THANGAMAYL.NS,Thangamayil Jewellery Ltd
+TEJASNET.NS,Tejas Networks Ltd
+TEAMLEASE.NS,TeamLease Services Ltd
+TCIEXP.NS,TCI Express Ltd
+TCPLPACK.NS,TCPL Packaging Ltd
+TCI.NS,Transport Corporation of India Ltd
+TAJGVK.NS,TAJ GVK Hotels & Resorts Ltd
+SYRMA.NS,Syrma SGS Technology Ltd
+SWSOLAR.NS,Waaree Renewable Technologies Ltd
+SUNDARMFIN.NS,Sundaram Finance Ltd
+SUDARSCHEM.NS,Sudarshan Chemical Industries Ltd
+SUVIDHAA.NS,Suvidhaa Infoserve Ltd
+SULA.NS,Sula Vineyards Ltd
+SUMICHEM.NS,Sumitomo Chemical India Ltd
+STAR.NS,Strides Pharma Science Ltd
+STLTECH.NS,Sterlite Technologies Ltd
+STERTOOLS.NS,Sterling Tools Ltd
+SPARC.NS,Sun Pharma Advanced Research Company Ltd
+SPANDANA.NS,Spandana Sphoorty Financial Ltd
+SOBHA.NS,Sobha Ltd
+SNOWMAN.NS,Snowman Logistics Ltd
+SKFINDIA.NS,SKF India Ltd
+SIS.NS,SIS Ltd
+SHYAMCENT.NS,Shyam Century Ferrous Ltd
+SHOPERSTOP.NS,Shoppers Stop Ltd
+SHILPAMED.NS,Shilpa Medicare Ltd
+SHANKARA.NS,Shankara Building Products Ltd
+SHRIPISTON.NS,Shri Ram Pistons & Rings Ltd
+SHREECEM.NS,Shree Cement Ltd
+SCHNEIDER.NS,Schneider Electric Infrastructure Ltd
+SBICARD.NS,SBI Cards and Payment Services Ltd
+SBILIFE.NS,SBI Life Insurance Co Ltd
+SAVENCONS.NS,Saven Technologies Ltd
+SASKEN.NS,Sasken Technologies Ltd
+SANOFI.NS,Sanofi India Ltd
+SANCO.NS,Sanco Trans Ltd
+SANDHAR.NS,Sandhar Technologies Ltd
+SAMHI.NS,SAMHI Hotels Ltd
+SALASAR.NS,Salasar Techno Engineering Ltd
+SAIL.NS,Steel Authority of India Ltd
+SAGCEM.NS,Sagar Cements Ltd
+SADBHAV.NS,Sadbhav Engineering Ltd
+ROSSELLIND.NS,Rossell India Ltd
+ROLEXRINGS.NS,Rolex Rings Ltd
+RITES.NS,RITES Ltd
+RPOWER.NS,Reliance Power Ltd
+RNAM.NS,Nippon Life India Asset Management Ltd
+RML.NS,Rane (Madras) Ltd
+RITES.NS,RITES Ltd
+RICOAUTO.NS,Rico Auto Industries Ltd
+RENUKA.NS,Shree Renuka Sugars Ltd
+REPCOHOME.NS,Repco Home Finance Ltd
+RELAXO.NS,Relaxo Footwears Ltd
+REDINGTON.NS,Redington Ltd
+RCF.NS,Rashtriya Chemicals and Fertilizers Ltd
+RATNAMANI.NS,Ratnamani Metals & Tubes Ltd
+RAMCOCEM.NS,Ramco Cements Ltd
+RALLIS.NS,Rallis India Ltd
+RADICO.NS,Radico Khaitan Ltd
+QUESS.NS,Quess Corp Ltd
+PVRINOX.NS,PVR INOX Ltd
+PVSL.NS,Paras Defence & Space Technologies Ltd
+PRESTIGE.NS,Prestige Estates Projects Ltd
+POLYPLEX.NS,Polyplex Corporation Ltd
+POLYCAB.NS,Polycab India Ltd
+PNCINFRA.NS,PNC Infratech Ltd
+POWERINDIA.NS,Hitachi Energy India Ltd
+POONAWALLA.NS,Poonawalla Fincorp Ltd
+PNBHOUSING.NS,PNB Housing Finance Ltd
+PNEUMATIC.NS,Pneumatic Industries Ltd
+PETRONET.NS,Petronet LNG Ltd
+PIDILITIND.NS,Pidilite Industries Ltd
+PGHL.NS,Procter & Gamble Health Ltd
+PGHH.NS,Procter & Gamble Hygiene & Health Care Ltd
+PEL.NS,Piramal Enterprises Ltd
+PERSISTENT.NS,Persistent Systems Ltd
+PCBL.NS,PCBL Ltd
+PAYTM.NS,One97 Communications Ltd (Paytm)
+PARTYCITY.NS,Party Cruisers Ltd
+PARAGMILK.NS,Parag Milk Foods Ltd
+PNBGILTS.NS,PNB Gilts Ltd
+PRAJIND.NS,Praj Industries Ltd
+POLYMED.NS,Poly Medicure Ltd
+PRESTIGE.NS,Prestige Estates Projects Ltd
+PSPPROJECT.NS,PSP Projects Ltd
+RAIN.NS,Rain Industries Ltd
+RITES.NS,RITES Ltd
+ROUTE.NS,Route Mobile Ltd
+RVNL.NS,Rail Vikas Nigam Ltd
+SAMHI.NS,SAMHI Hotels Ltd
+SBFC.NS,SBFC Finance Ltd
+SHARDACROP.NS,Sharda Cropchem Ltd
+SHILPAMED.NS,Shilpa Medicare Ltd
+SIMPLEXINF.NS,Simplex Infrastructures Ltd
+SIS.NS,SIS Ltd
+SJVN.NS,SJVN Ltd
+SMLISUZU.NS,SML Isuzu Ltd
+SOLARA.NS,Solara Active Pharma Sciences Ltd
+SONATSOFTW.NS,Sonata Software Ltd
+SOUTHBANK.NS,South Indian Bank Ltd
+SPARC.NS,Sun Pharma Advanced Research Co Ltd
+SPICEJET.NS,SpiceJet Ltd
+STAR.NS,Strides Pharma Science Ltd
+STLTECH.NS,Sterlite Technologies Ltd
+SUNPHARMA.NS,Sun Pharmaceutical Industries Ltd
+SUNTV.NS,Sun TV Network Ltd
+SUVENPHAR.NS,Suven Pharmaceuticals Ltd
+SUZLON.NS,Suzlon Energy Ltd
+SYMPHONY.NS,Symphony Ltd
+SYNGENE.NS,Syngene International Ltd
